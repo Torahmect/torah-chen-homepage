@@ -1,0 +1,561 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Torah Chen | 陈曈</title>
+    <meta
+      name="description"
+      content="Torah Chen is a PhD researcher working on urban AI, street-view perception, pedestrian visual accessibility, and human-centred city analytics."
+    >
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header" aria-label="Primary navigation">
+      <a class="brand" href="#top" aria-label="Torah Chen homepage">
+        <span class="brand-mark" aria-hidden="true">
+          <span class="brand-mark-main">TC</span>
+          <span class="brand-mark-dot"></span>
+        </span>
+        <span class="brand-wordmark">
+          <span class="brand-line">
+            <strong>Torah Chen</strong>
+            <em>陈曈</em>
+          </span>
+          <span class="brand-subline">Urban Visual Intelligence</span>
+        </span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav id="site-nav" class="site-nav">
+        <a href="#research">Research</a>
+        <a href="#projects">Projects</a>
+        <a href="#background">Background</a>
+        <a href="#activity">Activity</a>
+        <a href="#gallery">Figures</a>
+        <a href="#publications">Writing</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section id="top" class="hero">
+        <img class="hero-art" src="assets/atmosphere/hero.png" alt="">
+        <div class="hero-content">
+          <p class="eyebrow">Urban AI · Street-view Perception · Pedestrian Accessibility</p>
+          <div class="bilingual hero-grid">
+            <div class="lang-block zh">
+              <h1>陈曈</h1>
+              <p class="lead">
+                博士研究员，研究城市视觉感知、行人可达性与智能城市数据分析。研究工作将街景图像、
+                计算机视觉、空间网络与感知评价结合起来，构建面向人本规划的可解释指标。
+              </p>
+            </div>
+            <div class="lang-block en">
+              <h1>Torah Chen</h1>
+              <p class="lead">
+                PhD researcher working across urban visual perception, pedestrian accessibility,
+                and intelligent city analytics. The research combines street-view imagery,
+                computer vision, spatial networks, and perception-based evaluation for
+                human-centred planning.
+              </p>
+            </div>
+          </div>
+          <div class="hero-actions" aria-label="Page shortcuts">
+            <a class="button ghost" href="#gallery">View selected figures</a>
+            <a class="button ghost" href="mailto:T.Chen4@lboro.ac.uk">T.Chen4@lboro.ac.uk</a>
+          </div>
+          <div class="profile-links" aria-label="Academic profile links">
+            <a href="https://scholar.google.com/citations?user=uiGRYzkAAAAJ&amp;hl=en" target="_blank" rel="noreferrer">Google Scholar</a>
+            <a href="https://www.linkedin.com/in/tong-c-387951200/" target="_blank" rel="noreferrer">LinkedIn</a>
+            <a href="https://www.lboro.ac.uk/research/perceptive-city/" target="_blank" rel="noreferrer">Perceptive City Lab</a>
+            <a href="https://www.lboro.ac.uk/research/perceptive-city/projects/spatial-visual-measurement/" target="_blank" rel="noreferrer">Spatial-visual measurement</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="stats-strip" aria-label="Research snapshot">
+        <div>
+          <strong>Visual accessibility</strong>
+          <span>Perception-sensitive pedestrian metrics</span>
+        </div>
+        <div>
+          <strong>GeoAI workflow</strong>
+          <span>Street-view sampling and object detection</span>
+        </div>
+        <div>
+          <strong>Planning relevance</strong>
+          <span>Segment-level evidence for urban decisions</span>
+        </div>
+      </section>
+
+      <section id="research" class="section section-padded">
+        <div class="section-heading">
+          <p class="eyebrow">Research Focus</p>
+          <h2>城市视觉环境与空间智能</h2>
+        </div>
+        <div class="bilingual two-column">
+          <article class="text-panel zh">
+            <h3>研究主线</h3>
+            <p>
+              我关注 route-based 的视觉感知行人可达性：从日常服务可达的步行路线出发，识别沿途半永久、
+              常见且不完全遮挡通行，却会降低行走意愿的负面街景实物，如密植、停车、墙栅等，并将这些观测
+              转化为与感知体验相关的空间指标。
+            </p>
+          </article>
+          <article class="text-panel en">
+            <h3>Research Thread</h3>
+            <p>
+              The research measures route-based visual accessibility for pedestrians: starting
+              from everyday service-access walking routes, it identifies semi-permanent and
+              common streetscape objects that do not fully block movement but can reduce
+              willingness to walk, such as dense vegetation, parked vehicles, walls, and fences,
+              then translates these observations into perception-sensitive spatial metrics.
+            </p>
+          </article>
+        </div>
+        <ul class="tag-list research-tags">
+          <li>Street-view perception</li>
+          <li>YOLO / object detection</li>
+          <li>15-minute city</li>
+          <li>Accessibility metrics</li>
+          <li>GeoAI</li>
+          <li>Human-centred planning</li>
+        </ul>
+      </section>
+
+      <section id="gallery" class="section section-padded gallery-section">
+        <div class="section-heading wide">
+          <p class="eyebrow">Selected Research Figures</p>
+          <h2>实验结果与论文图表</h2>
+          <p>
+            Selected current figures are grouped by research logic: methodological framework,
+            route-based mapping, visual impediment maps, and optimization analysis.
+          </p>
+        </div>
+
+        <div class="featured-figure">
+          <button class="image-button" type="button" data-full="assets/research/pwi-research-framework.png" data-caption="Research framework · Perception-sensitive accessibility metric construction">
+            <img src="assets/research/pwi-research-framework.png" alt="Research framework for perception-sensitive pedestrian accessibility">
+          </button>
+          <div>
+            <p class="eyebrow">Framework</p>
+            <h3>From walkable access to perception-sensitive metrics</h3>
+            <p>
+              A current methodological figure connecting study areas, everyday destinations,
+              street-view sampling, visual impediment detection, perceptual weighting, and PWI mapping.
+            </p>
+          </div>
+        </div>
+
+        <div class="figure-group">
+          <h3>Method and route-based mapping</h3>
+          <div class="gallery-grid method-grid">
+            <figure class="gallery-card wide">
+              <button class="image-button" type="button" data-full="assets/research/pwi-sampling-workflow.png" data-caption="Street network construction, 20-m segmentation, sampling points, and image data">
+                <img src="assets/research/pwi-sampling-workflow.png" alt="Workflow from pedestrian base network to street-view image data">
+              </button>
+              <figcaption>
+                <span>Sampling workflow</span>
+                <strong>Network segmentation and street-view image collection</strong>
+              </figcaption>
+            </figure>
+            <figure class="gallery-card wide">
+              <button class="image-button" type="button" data-full="assets/research/pwi-city-maps.png" data-caption="PWI maps · Oxford, Loughborough, and London Camden">
+                <img src="assets/research/pwi-city-maps.png" alt="PWI maps for Oxford, Loughborough and Camden">
+              </button>
+              <figcaption>
+                <span>PWI mapping</span>
+                <strong>Perceived walkability index across three study areas</strong>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <div class="figure-group">
+          <h3>Visual impediment maps</h3>
+          <figure class="gallery-card full map-composite">
+            <div class="map-matrix">
+              <button class="image-button map-tile" type="button" data-full="assets/research/fig5-camden-fences.png" data-caption="Camden · Privacy fences detection">
+                <img src="assets/research/fig5-camden-fences.png" alt="Camden privacy fences detection map">
+              </button>
+              <button class="image-button map-tile" type="button" data-full="assets/research/fig5-camden-vegetation.png" data-caption="Camden · Dense vegetation detection">
+                <img src="assets/research/fig5-camden-vegetation.png" alt="Camden dense vegetation detection map">
+              </button>
+              <button class="image-button map-tile" type="button" data-full="assets/research/fig5-camden-vehicles.png" data-caption="Camden · Parked vehicles detection">
+                <img src="assets/research/fig5-camden-vehicles.png" alt="Camden parked vehicles detection map">
+              </button>
+              <button class="image-button map-tile" type="button" data-full="assets/research/fig5-loughborough-fences.png" data-caption="Loughborough · Privacy fences detection">
+                <img src="assets/research/fig5-loughborough-fences.png" alt="Loughborough privacy fences detection map">
+              </button>
+              <button class="image-button map-tile" type="button" data-full="assets/research/fig5-loughborough-vegetation.png" data-caption="Loughborough · Dense vegetation detection">
+                <img src="assets/research/fig5-loughborough-vegetation.png" alt="Loughborough dense vegetation detection map">
+              </button>
+              <button class="image-button map-tile" type="button" data-full="assets/research/fig5-loughborough-vehicles.png" data-caption="Loughborough · Parked vehicles detection">
+                <img src="assets/research/fig5-loughborough-vehicles.png" alt="Loughborough parked vehicles detection map">
+              </button>
+              <button class="image-button map-tile" type="button" data-full="assets/research/fig5-oxford-fences.png" data-caption="Oxford · Privacy fences detection">
+                <img src="assets/research/fig5-oxford-fences.png" alt="Oxford privacy fences detection map">
+              </button>
+              <button class="image-button map-tile" type="button" data-full="assets/research/fig5-oxford-vegetation.png" data-caption="Oxford · Dense vegetation detection">
+                <img src="assets/research/fig5-oxford-vegetation.png" alt="Oxford dense vegetation detection map">
+              </button>
+              <button class="image-button map-tile" type="button" data-full="assets/research/fig5-oxford-vehicles.png" data-caption="Oxford · Parked vehicles detection">
+                <img src="assets/research/fig5-oxford-vehicles.png" alt="Oxford parked vehicles detection map">
+              </button>
+            </div>
+            <figcaption>
+              <span>Route-based street-view objects</span>
+              <strong>Privacy fences, dense vegetation, and parked vehicles across Camden, Loughborough, and Oxford</strong>
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="figure-group">
+          <h3>Review and optimization evidence</h3>
+          <div class="gallery-grid evidence-grid">
+            <figure class="gallery-card full triptych-card">
+              <div class="triptych-grid">
+                <button class="image-button" type="button" data-full="assets/research/figure7a-pwi-difference.png" data-caption="PWI difference distribution · Oxford">
+                  <img src="assets/research/figure7a-pwi-difference.png" alt="PWI difference distribution map for Oxford">
+                </button>
+                <button class="image-button" type="button" data-full="assets/research/figure7b-pwi-difference.png" data-caption="PWI difference distribution · Loughborough">
+                  <img src="assets/research/figure7b-pwi-difference.png" alt="PWI difference distribution map for Loughborough">
+                </button>
+                <button class="image-button" type="button" data-full="assets/research/figure7c-pwi-difference.png" data-caption="PWI difference distribution · Camden">
+                  <img src="assets/research/figure7c-pwi-difference.png" alt="PWI difference distribution map for Camden">
+                </button>
+              </div>
+              <figcaption>
+                <span>PWI difference</span>
+                <strong>Distribution of perceived accessibility differences across three study areas</strong>
+              </figcaption>
+            </figure>
+            <div class="paired-figure-grid">
+              <figure class="gallery-card paired-card">
+                <button class="image-button" type="button" data-full="assets/research/opportunity-difference-maps.png" data-caption="Distribution of the 15-minute service-opportunity · Food, drink and multi-retail">
+                  <img src="assets/research/opportunity-difference-maps.png" alt="Distribution of 15-minute service opportunity for food drink and multi-retail">
+                </button>
+                <figcaption>
+                  <span>Service opportunity</span>
+                  <strong>Distribution of the 15-minute service-opportunity (Food, drink and multi-retail)</strong>
+                </figcaption>
+              </figure>
+              <figure class="gallery-card paired-card">
+                <button class="image-button" type="button" data-full="assets/research/allocation-population-segments.png" data-caption="Allocation of population to segments">
+                  <img src="assets/research/allocation-population-segments.png" alt="Allocation of population to segments">
+                </button>
+                <figcaption>
+                  <span>Population allocation</span>
+                  <strong>Allocation of population to segments</strong>
+                </figcaption>
+              </figure>
+            </div>
+            <figure class="gallery-card wide">
+              <button class="image-button" type="button" data-full="assets/research/pareto-3d-frontier.png" data-caption="3D Pareto frontier with enhanced scaling">
+                <img src="assets/research/pareto-3d-frontier.png" alt="3D Pareto frontier plots for Oxford Camden and Loughborough">
+              </button>
+              <figcaption>
+                <span>Pareto analysis</span>
+                <strong>Balancing perceived walkability, opportunity, and population</strong>
+              </figcaption>
+            </figure>
+            <figure class="gallery-card wide">
+              <button class="image-button" type="button" data-full="assets/research/pareto-optimal-zone.png" data-caption="Pareto optimal zone">
+                <img src="assets/research/pareto-optimal-zone.png" alt="Pareto optimal zone plots for Oxford Camden and Loughborough">
+              </button>
+              <figcaption>
+                <span>Optimal zone</span>
+                <strong>Pareto optimal zone across three study areas</strong>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="section section-padded">
+        <div class="section-heading">
+          <p class="eyebrow">Selected Work</p>
+          <h2>重点研究项目</h2>
+        </div>
+        <div class="project-list">
+          <article class="project-card text-only">
+            <p class="project-kicker">2025 · PhD research</p>
+            <div class="bilingual compact">
+              <div>
+                <h3>视觉感知行人可达性</h3>
+                <p>构建 PWI 方法，将街景视觉阻碍、15 分钟步行机会与街段人口暴露联系起来。</p>
+              </div>
+              <div>
+                <h3>Perceived pedestrian accessibility</h3>
+                <p>Develops PWI methods linking visual impediments, walking opportunities, and population exposure at street-segment scale.</p>
+              </div>
+            </div>
+          </article>
+          <article class="project-card text-only">
+            <p class="project-kicker">2025 · Loughborough in Motion / Town Observatory</p>
+            <div class="bilingual compact">
+              <div>
+                <h3>城市数据治理与可视化</h3>
+                <p>参与地方城市数据平台与交互式可视化研究，支持社区反馈与公共决策。</p>
+              </div>
+              <div>
+                <h3>Urban data governance</h3>
+                <p>Contributes to local urban data platforms and interactive visualization for community feedback and decision support.</p>
+              </div>
+            </div>
+          </article>
+          <article class="project-card text-only">
+            <p class="project-kicker">2024 · UKRI Branching Out</p>
+            <div class="bilingual compact">
+              <div>
+                <h3>人机协作与环境体验</h3>
+                <p>使用 GIS 与交互原型支持城市林地规划，探索 AI 生成内容在社区参与中的作用。</p>
+              </div>
+              <div>
+                <h3>Human-AI environmental engagement</h3>
+                <p>Used GIS and interaction prototyping to support treescape planning and AI-mediated community participation.</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="background" class="section section-padded background-section">
+        <div class="section-heading">
+          <p class="eyebrow">Education & Experience</p>
+          <h2>教育经历与职位经历</h2>
+        </div>
+
+        <div class="timeline-block">
+          <h3>Education</h3>
+          <article class="timeline-card">
+            <div class="bilingual compact">
+              <div>
+                <p class="project-kicker">2022.10 - 2026.09 Est. · Loughborough University</p>
+                <h3>交通与城市智能规划博士（PhD 在读）</h3>
+                <ul class="detail-list">
+                  <li>研究方向：视觉感知与行人路网的可达性计算、智能城市数据分析，以及计算机视觉与空间信息分析方法的结合。</li>
+                  <li>探索人类感知、环境特征与设计体验之间的规律和机制。</li>
+                  <li>获中国国家留学基金委员会（CSC）海外留学攻博全额奖学金。</li>
+                  <li>获拉夫堡大学国际交流奖学金及交通与城市规划组学术交流奖学金。</li>
+                </ul>
+              </div>
+              <div>
+                <p class="project-kicker">2022.10 - 2026.09 Est. · Loughborough University</p>
+                <h3>PhD candidate in Transport and Urban Intelligent Planning</h3>
+                <ul class="detail-list">
+                  <li>Research on visual perception, pedestrian network accessibility, intelligent urban data analytics, computer vision, and spatial information analysis.</li>
+                  <li>Examines mechanisms linking human perception, environmental features, and design experience.</li>
+                  <li>Awarded the China Scholarship Council full PhD scholarship for overseas study.</li>
+                  <li>Awarded Loughborough international exchange and Transport & Urban Planning academic exchange scholarships.</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <article class="timeline-card">
+            <div class="bilingual compact">
+              <div>
+                <p class="project-kicker">2020.10 - 2021.12 · University College London</p>
+                <h3>建筑和城市设计硕士（MSc）</h3>
+              </div>
+              <div>
+                <p class="project-kicker">2020.10 - 2021.12 · University College London</p>
+                <h3>MSc in Building and Urban Design in Development</h3>
+              </div>
+            </div>
+          </article>
+
+          <article class="timeline-card">
+            <div class="bilingual compact">
+              <div>
+                <p class="project-kicker">2016.09 - 2020.07 · 浙江工商大学</p>
+                <h3>人文地理与城乡规划学士（BSc）</h3>
+                <ul class="detail-list">
+                  <li>获“互联网+”大学生创新创业大赛省级铜奖、校级一等奖学金与校友奖学金，并获创新创业学院荣誉学位。</li>
+                  <li>毕业实习于浙江省城乡规划设计院，作为助理工程师参与浙江省衢州市乡村整治和规划项目方案设计。</li>
+                </ul>
+              </div>
+              <div>
+                <p class="project-kicker">2016.09 - 2020.07 · Zhejiang Gongshang University</p>
+                <h3>BSc in Human Geography and Urban-Rural Planning</h3>
+                <ul class="detail-list">
+                  <li>Awarded provincial bronze prize in the Internet+ Innovation and Entrepreneurship Competition, university first-class scholarship, alumni scholarship, and an honours degree from the Innovation and Entrepreneurship College.</li>
+                  <li>Graduation internship at Zhejiang Urban and Rural Planning Design Institute, contributing as assistant engineer to rural improvement and planning proposals in Quzhou, Zhejiang.</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="timeline-block">
+          <h3>Professional Experience</h3>
+          <article class="timeline-card">
+            <div class="bilingual compact">
+              <div>
+                <p class="project-kicker">2023.04 - 2023.10 · 英国拉夫堡</p>
+                <h3>研究助理（RA）· “城市灾后重建数字解决方案”国际合作项目</h3>
+                <ul class="detail-list">
+                  <li>参与 UKRI 资助的跨国跨学科项目，聚焦 AI 与数字技术在城市韧性治理中的应用。</li>
+                  <li>负责数字化研究成果进度把控，协助 3D 混凝土打印、BIM、微型交通等研究组进行数据可视化与信息集成。</li>
+                  <li>协调跨国际、交叉领域学术会议沟通，支持多领域研究成果集成与传播。</li>
+                </ul>
+              </div>
+              <div>
+                <p class="project-kicker">2023.04 - 2023.10 · Loughborough, UK</p>
+                <h3>Research Assistant · Digital Solutions for Post-disaster Urban Reconstruction</h3>
+                <ul class="detail-list">
+                  <li>Worked on a UKRI-funded international interdisciplinary project on AI and digital technologies for urban resilience governance.</li>
+                  <li>Tracked digital research outputs and supported data visualization and information integration across 3D concrete printing, BIM, and micro-mobility research teams.</li>
+                  <li>Coordinated cross-national academic communication and helped integrate and disseminate multi-domain research outcomes.</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <article class="timeline-card">
+            <div class="bilingual compact">
+              <div>
+                <p class="project-kicker">2022.02 - 2022.08 · 中国上海</p>
+                <h3>项目运营负责人 · 上海龙安京华城市建设发展有限公司</h3>
+                <ul class="detail-list">
+                  <li>负责城市更新与产业振兴项目管理，聚焦城市空间再开发与决策流程优化。</li>
+                  <li>统筹项目进度与资源协调，主导国际设计竞标流程，参与浦东新区镇域振兴与产业规划项目并形成落地实施方案。</li>
+                  <li>项目成果与竞标策划被选为公司重点案例，用于后续城市更新咨询项目展示。</li>
+                </ul>
+              </div>
+              <div>
+                <p class="project-kicker">2022.02 - 2022.08 · Shanghai, China</p>
+                <h3>Project Operations Lead · Longan Jinghua Urban Construction Development</h3>
+                <ul class="detail-list">
+                  <li>Managed urban renewal and industrial revitalization projects focused on spatial redevelopment and decision-process optimization.</li>
+                  <li>Coordinated timelines and resources, led international design-bid workflows, and contributed to town-level revitalization and industrial planning proposals in Pudong New Area.</li>
+                  <li>Project outcomes and bidding strategy were selected as company showcase cases for later urban renewal consulting work.</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="activity" class="section section-padded activity-section">
+        <div class="section-heading wide">
+          <p class="eyebrow">Project Activity</p>
+          <h2>项目活动与学术现场</h2>
+          <p>
+            Selected moments from project engagement, workshop facilitation, teaching, and
+            research assistant work.
+          </p>
+        </div>
+        <div class="activity-grid">
+          <figure class="activity-card">
+            <img src="assets/activity/workshop-teaching.jpg" alt="Workshop presentation on computer vision and urban analysis">
+            <figcaption>
+              <span>研讨会主持 · Workshop facilitation</span>
+              <strong>主持研究研讨与技术方法分享</strong>
+              <p>Seminar facilitation and teaching around computer vision, spatial analysis, and urban perception methods.</p>
+            </figcaption>
+          </figure>
+          <figure class="activity-card">
+            <img src="assets/activity/research-assistant-group.jpg" alt="Research assistant project group photo at Loughborough University">
+            <figcaption>
+              <span>研究助理 · Research assistantship</span>
+              <strong>参与跨国合作研究与项目协调</strong>
+              <p>Research assistant work supporting interdisciplinary collaboration and digital urban resilience projects.</p>
+            </figcaption>
+          </figure>
+          <figure class="activity-card">
+            <img src="assets/activity/conference-presentation.jpg" alt="Conference presentation on street-view imagery and accessibility measurement">
+            <figcaption>
+              <span>会议展示 · Conference presentation</span>
+              <strong>展示街景图像与行人可达性研究</strong>
+              <p>Academic presentation on pedestrian-centred accessibility measurement through street-view imagery.</p>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section id="publications" class="section section-padded split-section">
+        <div class="section-heading">
+          <p class="eyebrow">Writing & Teaching</p>
+          <h2>论文、会议与教学</h2>
+        </div>
+        <div class="bilingual two-column">
+          <article class="text-panel">
+            <h3>Academic outputs</h3>
+            <ol class="pub-list">
+              <li>Pedestrian Accessibility in 15-Minute Cities: A Systematic Review of Measurement Methodologies and Perceptible Aspects.</li>
+              <li>Perceived accessibility in urban streetscapes: A method using street-view images and object detection.</li>
+              <li><a href="https://osf.io/abyqh/files/yhmcb" target="_blank" rel="noreferrer">Assessing Pedestrian Visual Perception Using Open-Vocabulary Object Detection in Urban Street Scenes</a>, CUPUM 2025.</li>
+              <li><a href="https://www.researchgate.net/publication/381854538_Measuring_Spatial-Visual_Accessibility_in_the_15-Minute_City_Integrating_Geographical_and_Visual_Information" target="_blank" rel="noreferrer">Measuring Spatial-Visual Accessibility in the 15-Minute City</a>, Space Syntax Symposium 2024.</li>
+              <li><a href="https://www.researchgate.net/publication/385346046_Refining_Urban_Accessibility_Measurement_through_Street_View_Imagery_A_Pedestrian-Centric_Approach" target="_blank" rel="noreferrer">Refining Urban Accessibility Measurement through Street View Imagery</a>, AESOP 2024.</li>
+            </ol>
+            <div class="profile-links compact-links" aria-label="Research profile links">
+              <a href="https://scholar.google.com/citations?user=uiGRYzkAAAAJ&amp;hl=en" target="_blank" rel="noreferrer">Google Scholar</a>
+              <a href="https://www.lboro.ac.uk/research/perceptive-city/projects/spatial-visual-measurement/" target="_blank" rel="noreferrer">Project page</a>
+            </div>
+          </article>
+          <article class="text-panel">
+            <h3>Teaching & academic service</h3>
+            <div class="service-list">
+              <div class="service-item">
+                <p class="zh-text">连续三年承担教学助理与课程支持工作，参与《高级城市规划理论》《QGIS 软件实践》《MATLAB 编程技巧》等课程备课、课件制作、课堂组织、软件演示、技术答疑，并负责部分专题内容的独立讲授。</p>
+                <p>Three years of teaching assistance and course delivery support for Advanced Urban Planning Theory, QGIS practical sessions, and MATLAB programming, including lesson preparation, slide development, classroom coordination, software demonstrations, technical troubleshooting, and independent delivery of selected teaching sessions.</p>
+              </div>
+              <div class="service-item">
+                <p class="zh-text">持续参与本科与硕士研究指导，协助学生推进研究设计、数据分析、技术实现与可视化表达，支持跨学科研究协作。</p>
+                <p>Supported undergraduate and MSc research supervision across research design, data analysis, technical implementation, and visual communication.</p>
+              </div>
+              <div class="service-item">
+                <p class="zh-text">参与 AESOP、CUPUM、Space Syntax Symposium、RGS-IBG 等国际会议展示与合作研究沟通，负责议程协调、材料整理、评审跟进与跨文化沟通。</p>
+                <p>Contributed to international conference presentations and collaborative research communication across AESOP, CUPUM, Space Syntax Symposium, and RGS-IBG, including agenda coordination, material preparation, review follow-up, and cross-cultural communication.</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact" class="contact-section">
+        <div class="contact-card">
+          <div class="bilingual contact-copy">
+            <div>
+              <p class="eyebrow">Contact</p>
+              <h2>讨论城市视觉、GeoAI 与人本规划</h2>
+              <p>欢迎就研究合作、学术交流与城市数据可视化项目联系我。</p>
+            </div>
+            <div>
+              <p class="eyebrow">Get in touch</p>
+              <h2>Urban visual intelligence, GeoAI, and human-centred planning</h2>
+              <p>Open to research conversations, collaborations, and data-informed urban design projects.</p>
+            </div>
+          </div>
+          <a class="button primary" href="mailto:T.Chen4@lboro.ac.uk">Email Torah Chen</a>
+          <div class="profile-links contact-links" aria-label="Contact profile links">
+            <a href="https://scholar.google.com/citations?user=uiGRYzkAAAAJ&amp;hl=en" target="_blank" rel="noreferrer">Google Scholar</a>
+            <a href="https://www.linkedin.com/in/tong-c-387951200/" target="_blank" rel="noreferrer">LinkedIn</a>
+            <a href="https://www.lboro.ac.uk/research/perceptive-city/" target="_blank" rel="noreferrer">Perceptive City Lab</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>© 2026 Torah Chen · 陈曈</span>
+      <a href="#top">Back to top</a>
+    </footer>
+
+    <div class="lightbox" hidden>
+      <button class="lightbox-close" type="button" aria-label="Close image preview">×</button>
+      <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="">
+      <p></p>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
