@@ -1,16 +1,16 @@
 :root {
-  --bg: #f2f4f7;
-  --bg-2: #e9eef3;
-  --panel: rgba(255, 255, 255, 0.74);
-  --panel-2: rgba(247, 250, 253, 0.82);
-  --ink: #101820;
-  --muted: #5e6470;
-  --line: rgba(16, 24, 32, 0.12);
-  --cyan: #9ec9e6;
-  --blue: #1e325a;
-  --sand: #6f89a5;
-  --coral: #8fb8d6;
-  --shadow: 0 22px 58px rgba(30, 50, 90, 0.12);
+  --bg: #fff8ee;
+  --bg-2: #f5eadc;
+  --panel: rgba(255, 253, 247, 0.64);
+  --panel-2: rgba(249, 239, 224, 0.52);
+  --ink: #27383a;
+  --muted: #637372;
+  --line: rgba(50, 78, 80, 0.16);
+  --cyan: #35bfc6;
+  --blue: #78a8df;
+  --sand: #d8a837;
+  --coral: #e97861;
+  --shadow: 0 18px 48px rgba(82, 59, 35, 0.13);
   --radius: 8px;
 }
 
@@ -26,10 +26,10 @@ body {
   margin: 0;
   color: var(--ink);
   background:
-    linear-gradient(rgba(16, 24, 32, 0.045) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(16, 24, 32, 0.045) 1px, transparent 1px),
-    linear-gradient(135deg, rgba(158, 201, 230, 0.2), transparent 30%),
-    linear-gradient(315deg, rgba(30, 50, 90, 0.08), transparent 38%),
+    linear-gradient(rgba(39, 56, 58, 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(39, 56, 58, 0.045) 1px, transparent 1px),
+    linear-gradient(135deg, rgba(53, 191, 198, 0.12), transparent 30%),
+    linear-gradient(315deg, rgba(233, 120, 97, 0.1), transparent 34%),
     var(--bg);
   background-size: 48px 48px, 48px 48px, auto, auto, auto;
   font-family: Inter, "Helvetica Neue", Arial, "Noto Sans SC", "Source Han Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
@@ -93,7 +93,7 @@ a {
   z-index: 100;
   padding: 10px 14px;
   background: var(--ink);
-  color: #f8fbff;
+  color: #fffdf7;
   border-radius: var(--radius);
   transition: top 0.2s ease;
 }
@@ -111,10 +111,10 @@ a {
   justify-content: space-between;
   gap: 24px;
   padding: 14px clamp(18px, 4vw, 56px);
-  background: rgba(242, 244, 247, 0.78);
+  background: rgba(255, 248, 238, 0.78);
   border-bottom: 1px solid var(--line);
   backdrop-filter: blur(18px);
-  box-shadow: 0 12px 34px rgba(16, 24, 32, 0.07);
+  box-shadow: 0 10px 30px rgba(65, 49, 32, 0.06);
 }
 
 .brand {
@@ -131,13 +131,13 @@ a {
   width: 44px;
   height: 44px;
   place-items: center;
-  border: 1px solid rgba(158, 201, 230, 0.78);
+  border: 1px solid rgba(111, 212, 220, 0.62);
   border-radius: 14px;
   color: var(--ink);
   background:
-    linear-gradient(135deg, rgba(255, 255, 255, 0.9), rgba(158, 201, 230, 0.58)),
+    linear-gradient(135deg, rgba(53, 191, 198, 0.72), rgba(255, 224, 133, 0.62)),
     rgba(255, 255, 255, 0.88);
-  box-shadow: 0 12px 28px rgba(30, 50, 90, 0.16);
+  box-shadow: 0 12px 26px rgba(53, 191, 198, 0.18);
   isolation: isolate;
   overflow: hidden;
 }
@@ -152,14 +152,14 @@ a {
 
 .brand-mark::before {
   inset: 7px;
-  border: 1px solid rgba(16, 24, 32, 0.16);
+  border: 1px solid rgba(39, 56, 58, 0.2);
   border-radius: 10px;
 }
 
 .brand-mark::after {
   width: 38px;
   height: 1px;
-  background: rgba(30, 50, 90, 0.22);
+  background: rgba(39, 56, 58, 0.26);
   transform: rotate(-34deg);
 }
 
@@ -176,8 +176,8 @@ a {
   width: 5px;
   height: 5px;
   border-radius: 50%;
-  background: var(--blue);
-  box-shadow: 0 0 0 4px rgba(158, 201, 230, 0.28);
+  background: var(--coral);
+  box-shadow: 0 0 0 4px rgba(233, 135, 115, 0.18);
 }
 
 .brand-wordmark {
@@ -194,7 +194,7 @@ a {
   top: 2px;
   bottom: 2px;
   width: 1px;
-  background: linear-gradient(var(--cyan), rgba(30, 50, 90, 0.38));
+  background: linear-gradient(var(--cyan), rgba(216, 168, 55, 0.55));
 }
 
 .brand-line {
@@ -247,7 +247,7 @@ a {
 .site-nav a:hover,
 .site-nav a:focus-visible {
   color: var(--ink);
-  background: rgba(158, 201, 230, 0.18);
+  background: rgba(53, 191, 198, 0.12);
 }
 
 .nav-toggle {
@@ -281,8 +281,8 @@ a {
   height: 100%;
   object-fit: cover;
   object-position: center;
-  opacity: 0.56;
-  filter: grayscale(0.18) saturate(0.78) contrast(0.94) brightness(1.08);
+  opacity: 0.68;
+  filter: saturate(1.14) contrast(0.96) brightness(1.08);
 }
 
 .hero::before {
@@ -290,9 +290,9 @@ a {
   position: absolute;
   inset: 0;
   background:
-    linear-gradient(135deg, rgba(158, 201, 230, 0.28), transparent 34%),
-    linear-gradient(315deg, rgba(30, 50, 90, 0.16), transparent 40%),
-    linear-gradient(180deg, rgba(255, 255, 255, 0.2), rgba(233, 238, 243, 0.22));
+    linear-gradient(135deg, rgba(53, 191, 198, 0.18), transparent 34%),
+    linear-gradient(315deg, rgba(233, 120, 97, 0.14), transparent 38%),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.08), rgba(216, 168, 55, 0.1));
 }
 
 .hero::after {
@@ -300,8 +300,8 @@ a {
   position: absolute;
   inset: 0;
   background:
-    linear-gradient(90deg, rgba(242, 244, 247, 0.96) 0%, rgba(242, 244, 247, 0.78) 42%, rgba(242, 244, 247, 0.24) 100%),
-    linear-gradient(0deg, rgba(233, 238, 243, 0.88) 0%, rgba(242, 244, 247, 0.04) 48%);
+    linear-gradient(90deg, rgba(255, 248, 238, 0.9) 0%, rgba(255, 248, 238, 0.68) 42%, rgba(255, 248, 238, 0.18) 100%),
+    linear-gradient(0deg, rgba(255, 248, 238, 0.72) 0%, rgba(255, 248, 238, 0.03) 48%);
 }
 
 .hero-content {
@@ -405,10 +405,10 @@ h3 {
   align-items: center;
   min-height: 34px;
   padding: 7px 10px;
-  border: 1px solid rgba(158, 201, 230, 0.48);
+  border: 1px solid rgba(53, 191, 198, 0.34);
   border-radius: 999px;
-  color: var(--blue);
-  background: rgba(255, 255, 255, 0.52);
+  color: #25484b;
+  background: rgba(255, 255, 255, 0.46);
   backdrop-filter: blur(12px);
   font-size: 0.78rem;
   font-weight: 800;
@@ -417,9 +417,9 @@ h3 {
 
 .profile-links a:hover,
 .profile-links a:focus-visible {
-  border-color: rgba(30, 50, 90, 0.28);
-  color: #101820;
-  background: rgba(158, 201, 230, 0.28);
+  border-color: rgba(233, 120, 97, 0.68);
+  color: #8b3d31;
+  background: rgba(233, 120, 97, 0.1);
 }
 
 .hero-portrait {
@@ -429,10 +429,10 @@ h3 {
   width: clamp(180px, 19vw, 252px);
   margin: 0;
   overflow: hidden;
-  border: 1px solid rgba(158, 201, 230, 0.46);
+  border: 1px solid rgba(50, 78, 80, 0.18);
   border-radius: var(--radius);
-  background: linear-gradient(180deg, rgba(255, 255, 255, 0.82), rgba(233, 238, 243, 0.68));
-  box-shadow: 0 22px 52px rgba(30, 50, 90, 0.16);
+  background: linear-gradient(180deg, rgba(255, 253, 247, 0.7), rgba(255, 247, 236, 0.5));
+  box-shadow: 0 18px 46px rgba(82, 59, 35, 0.14);
   backdrop-filter: blur(16px);
 }
 
@@ -443,7 +443,7 @@ h3 {
   object-fit: cover;
   object-position: center 36%;
   border-bottom: 1px solid var(--line);
-  background: #f8fbff;
+  background: #fffdf7;
 }
 
 .hero-portrait figcaption {
@@ -467,21 +467,21 @@ h3 {
   justify-content: center;
   min-height: 44px;
   padding: 11px 18px;
-  border: 1px solid rgba(16, 24, 32, 0.14);
+  border: 1px solid rgba(50, 78, 80, 0.14);
   border-radius: 999px;
   font-weight: 800;
   text-decoration: none;
 }
 
 .button.primary {
-  color: #f8fbff;
-  background: var(--blue);
-  border-color: rgba(30, 50, 90, 0.72);
+  color: #fffdf7;
+  background: var(--ink);
+  border-color: rgba(39, 56, 58, 0.72);
 }
 
 .button.ghost {
   color: var(--ink);
-  background: rgba(255, 255, 255, 0.62);
+  background: rgba(255, 253, 247, 0.48);
   backdrop-filter: blur(14px);
 }
 
@@ -489,7 +489,7 @@ h3 {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   border-bottom: 1px solid var(--line);
-  background: rgba(255, 255, 255, 0.56);
+  background: rgba(255, 253, 247, 0.42);
   backdrop-filter: blur(18px);
 }
 
@@ -546,7 +546,7 @@ h3 {
 .contact-card {
   border: 1px solid var(--line);
   border-radius: var(--radius);
-  background: linear-gradient(180deg, rgba(255, 255, 255, 0.76), rgba(247, 250, 253, 0.66));
+  background: linear-gradient(180deg, var(--panel), var(--panel-2));
   box-shadow: var(--shadow);
   backdrop-filter: blur(18px);
 }
@@ -572,8 +572,8 @@ h3 {
   padding: 7px 10px;
   border: 1px solid var(--line);
   border-radius: 999px;
-  background: rgba(158, 201, 230, 0.18);
-  color: var(--blue);
+  background: rgba(255, 224, 133, 0.2);
+  color: #5b4a20;
   font-size: 0.86rem;
   font-weight: 700;
 }
@@ -819,7 +819,7 @@ figcaption strong {
   overflow: hidden;
   border: 1px solid var(--line);
   border-radius: var(--radius);
-  background: linear-gradient(180deg, rgba(255, 255, 255, 0.76), rgba(247, 250, 253, 0.66));
+  background: linear-gradient(180deg, var(--panel), var(--panel-2));
   box-shadow: var(--shadow);
   backdrop-filter: blur(18px);
 }
@@ -833,7 +833,7 @@ figcaption strong {
 }
 
 .activity-card figcaption {
-  background: linear-gradient(180deg, rgba(255, 255, 255, 0.88), rgba(247, 250, 253, 0.78));
+  background: linear-gradient(180deg, rgba(255, 253, 247, 0.68), rgba(255, 247, 236, 0.52));
 }
 
 .activity-card figcaption p {
@@ -887,7 +887,7 @@ figcaption strong {
 
 .pub-list a:hover,
 .pub-list a:focus-visible {
-  color: #101820;
+  color: #27383a;
 }
 
 .compact-links {
@@ -903,7 +903,7 @@ figcaption strong {
   display: grid;
   gap: 7px;
   padding-left: 14px;
-  border-left: 2px solid rgba(158, 201, 230, 0.74);
+  border-left: 2px solid rgba(53, 191, 198, 0.72);
 }
 
 .service-item p {
@@ -920,9 +920,9 @@ figcaption strong {
   overflow: hidden;
   padding: clamp(80px, 10vw, 128px) 18px;
   background:
-    linear-gradient(90deg, rgba(242, 244, 247, 0.97), rgba(242, 244, 247, 0.78)),
+    linear-gradient(90deg, rgba(255, 248, 238, 0.9), rgba(255, 248, 238, 0.62)),
     url("assets/atmosphere/footer.png") center / cover no-repeat,
-    linear-gradient(135deg, rgba(158, 201, 230, 0.2), transparent 36%),
+    linear-gradient(135deg, rgba(53, 191, 198, 0.16), transparent 36%),
     var(--bg-2);
 }
 
@@ -932,7 +932,7 @@ figcaption strong {
   inset: 0;
   background:
     linear-gradient(135deg, rgba(255, 255, 255, 0.28), transparent 34%),
-    linear-gradient(315deg, rgba(30, 50, 90, 0.08), transparent 34%);
+    linear-gradient(315deg, rgba(233, 120, 97, 0.1), transparent 34%);
   pointer-events: none;
 }
 
@@ -965,7 +965,7 @@ figcaption strong {
   padding: 24px clamp(18px, 4vw, 56px);
   border-top: 1px solid var(--line);
   color: var(--muted);
-  background: rgba(242, 244, 247, 0.86);
+  background: rgba(255, 248, 238, 0.82);
 }
 
 .lightbox {
@@ -1095,7 +1095,7 @@ figcaption strong {
     padding: 10px;
     border: 1px solid var(--line);
     border-radius: var(--radius);
-    background: rgba(247, 250, 253, 0.98);
+    background: rgba(255, 253, 247, 0.96);
     box-shadow: var(--shadow);
   }
 
