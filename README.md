@@ -2,9 +2,9 @@
 
 Static bilingual personal homepage for Torah Chen / 陈曈.
 
-The site is designed as a research portfolio around urban visual intelligence,
-street-view perception, pedestrian accessibility, GeoAI, academic outputs, and
-project activity.
+The site is designed as a research portfolio around urban governance, urban
+perception, resilience and emergency management, public policy, GeoAI, academic
+outputs, and interdisciplinary project activity.
 
 ## Structure
 
