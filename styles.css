@@ -325,6 +325,27 @@ a {
   flex-direction: column;
 }
 
+.hero-grid .hero-credentials,
+.hero-grid .hero-research-heading {
+  color: color-mix(in srgb, var(--blue) 45%, #183551);
+}
+
+.hero-credentials span {
+  display: block;
+}
+
+@media (min-width: 901px) {
+  .hero-credentials {
+    min-block-size: 4lh;
+  }
+}
+
+.hero-research-heading {
+  margin: 0 0 8px;
+  font-size: 1.05rem;
+  line-height: 1.35;
+}
+
 h1,
 h2,
 h3,
