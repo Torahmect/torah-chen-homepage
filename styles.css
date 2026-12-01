@@ -327,7 +327,11 @@ a {
 
 .hero-grid .hero-credentials,
 .hero-grid .hero-research-heading {
-  color: color-mix(in srgb, var(--blue) 45%, #183551);
+  font-size: 1.05rem;
+}
+
+.hero-grid .hero-credentials {
+  color: var(--muted);
 }
 
 .hero-credentials span {
@@ -335,14 +339,22 @@ a {
 }
 
 @media (min-width: 901px) {
-  .hero-credentials {
-    min-block-size: 4lh;
+  .hero-grid {
+    row-gap: 0;
+  }
+
+  .hero-grid .lang-block {
+    display: grid;
+    grid-row: span 3;
+    grid-template-rows: subgrid;
+    align-self: stretch;
+    align-items: start;
   }
 }
 
 .hero-research-heading {
   margin: 0 0 8px;
-  font-size: 1.05rem;
+  color: color-mix(in srgb, var(--blue) 45%, #183551);
   line-height: 1.35;
 }
 
