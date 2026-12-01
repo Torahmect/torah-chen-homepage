@@ -217,15 +217,6 @@ a {
   font-weight: 700;
 }
 
-.brand-subline {
-  color: var(--muted);
-  font-size: 0.66rem;
-  font-weight: 800;
-  letter-spacing: 0.15em;
-  line-height: 1;
-  text-transform: uppercase;
-}
-
 .site-nav {
   display: flex;
   align-items: center;
@@ -785,7 +776,7 @@ figcaption strong {
 .contact-section {
   position: relative;
   overflow: hidden;
-  padding: clamp(54px, 7vw, 82px) 18px;
+  padding: clamp(54px, 7vw, 82px) 10px;
   background:
     linear-gradient(90deg, rgba(255, 248, 238, 0.9), rgba(255, 248, 238, 0.62)),
     url("assets/atmosphere/footer.png") center / cover no-repeat,
@@ -807,21 +798,37 @@ figcaption strong {
   position: relative;
   z-index: 1;
   display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-columns: auto minmax(0, 1fr);
   gap: 24px;
   align-items: center;
-  width: min(1120px, 100%);
+  width: min(1280px, 100%);
   margin: 0 auto;
   padding: clamp(22px, 3vw, 30px);
 }
 
-.contact-links {
+.contact-copy {
   grid-column: 1 / -1;
-  margin-top: -10px;
+}
+
+.contact-links {
+  margin: 0;
+}
+
+.contact-email {
+  max-width: 100%;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+
+@media (min-width: 740px) {
+  .bilingual.contact-copy {
+    grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+  }
 }
 
 .contact-copy h2 {
   margin-bottom: 12px;
+  text-wrap: balance;
   font-size: clamp(1.35rem, 2.4vw, 2.15rem);
 }
 
@@ -910,10 +917,6 @@ figcaption strong {
 
   .brand em {
     font-size: 0.78rem;
-  }
-
-  .brand-subline {
-    display: none;
   }
 
   .hero {
