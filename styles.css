@@ -360,8 +360,8 @@ h1 {
   font-weight: 800;
 }
 
-.en h1 {
-  max-width: 9.8ch;
+.hero-grid h1 {
+  text-wrap: balance;
 }
 
 h2 {
@@ -384,6 +384,10 @@ h3 {
   font-size: clamp(0.98rem, 1.22vw, 1.08rem);
   font-weight: 450;
   line-height: 1.62;
+}
+
+.hero-grid .lead + .lead {
+  margin-top: 0.75rem;
 }
 
 .hero-actions {
