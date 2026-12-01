@@ -520,6 +520,10 @@ h3 {
   margin: 0;
 }
 
+#research .text-panel p + h3 {
+  margin-top: 1.5rem;
+}
+
 .tag-list {
   display: flex;
   flex-wrap: wrap;
